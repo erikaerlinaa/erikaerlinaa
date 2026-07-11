@@ -1,10 +1,14 @@
 <h1 align="center">Hi, I'm Erika</h1>
-<p align="center"><em>Building data pipelines & ML systems — with care for how they actually run in production.</em></p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=7EE8FA&center=true&vCenter=true&width=500&lines=Building+data+pipelines+and+AI+systems;that+actually+run+in+production" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gusti-ayu-putu-erika-erlina-2105a5219/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Erika%20Erlina-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
+  <img src="https://komarev.com/ghpvc/?username=erikaerlinaa&style=flat-square&color=blue" alt="profile views"/>
 </p>
 
 ---
@@ -18,6 +22,10 @@ I build data pipelines and AI systems that actually run in production not just i
 **Data Engineering**: ELT or ETL pipelines (Airflow, dbt, BigQuery), Cloud Run Jobs, web & GMaps scraping at scale (80k++ records), stateful workflow design, dual logging (DB + spreadsheet), DB backed caching with smart invalidation
 
 **Problem solving**: debugging edge cases in production pipelines, tracing failures across distributed jobs, fixing LLM hallucination patterns in prompts
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=erikaerlinaa&theme=react-dark&hide_border=true&area=true" width="100%" />
+</p>
 
 ---
 
@@ -107,6 +115,15 @@ I build data pipelines and AI systems that actually run in production not just i
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=erikaerlinaa&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://streak-stats.demolab.com?user=erikaerlinaa&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=erikaerlinaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=erikaerlinaa&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erikaerlinaa&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-profile-trophy.vercel.app/?username=erikaerlinaa&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:1a1b27&height=80&section=footer" width="100%" />
 </p>
