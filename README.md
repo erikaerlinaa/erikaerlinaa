@@ -1,14 +1,15 @@
-<h1 align="center">Hi, I'm Erika</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2838,50:264653,100:2d6a4f&height=180&section=header&text=Hi%2C%20I'm%20Erika&fontColor=ffffff&fontSize=36&fontAlignY=35&desc=Orchestration%20%7C%20AI%20%7C%20Data%20Systems&descSize=16&descAlignY=55&descColor=a8dadc" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=7EE8FA&center=true&vCenter=true&width=500&lines=Building+data+pipelines+and+AI+systems;that+actually+run+in+production" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=a8dadc&center=true&vCenter=true&width=500&lines=Orchestrating+data+pipelines+and+AI+workflows;from+scheduling+to+production" alt="Typing SVG" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Focus-Orchestration_%26_AI-2d6a4f?style=flat-square"/>
   <a href="https://www.linkedin.com/in/gusti-ayu-putu-erika-erlina-2105a5219/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Erika%20Erlina-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Erika%20Erlina-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=erikaerlinaa&style=flat-square&color=blue" alt="profile views"/>
+  <img src="https://img.shields.io/badge/Open%20to-Collaborate-2ea043?style=flat-square"/>
 </p>
 
 ---
@@ -115,15 +116,5 @@ I build data pipelines and AI systems that actually run in production not just i
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=erikaerlinaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=erikaerlinaa&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erikaerlinaa&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-profile-trophy.vercel.app/?username=erikaerlinaa&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:1a1b27&height=80&section=footer" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=erikaerlinaa&theme=tokyonight&hide_border=true&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false" width="60%" />
 </p>
